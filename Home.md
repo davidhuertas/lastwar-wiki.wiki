@@ -1,8 +1,6 @@
 # Last-War Wiki
 Welcome to the Last-War Wiki.
 
-To edit the wiki, you only need a GitHub account. To get write access to the repository, contact jonas/FosCo ([Discord](https://discord.gg/HfDsGMw) / [Forum](https://forum.X-Wars.de/memberlist.php?mode=viewprofile&u=711)).
-
 ## Last-War Overview
 
 * [Races](Races)
